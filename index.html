@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulário de Orientação de Cursos</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>Formulário de Orientação de Cursos</h1>
+    <p>Responda honestamente para receber uma recomendação de curso adequada.</p>
+    <form method="POST">
+
+        {% for i in range(1, 15) %}
+        <div class="radio-group">
+            {% if i == 1 %}
+            <p>1. O que mais te motivou a se inscrever em um curso de tecnologia?</p>
+            <label><input type="radio" name="p1" value="A" required> Curiosidade e vontade de aprender algo novo</label>
+            <label><input type="radio" name="p1" value="B"> Buscar uma oportunidade de trabalho</label>
+            <label><input type="radio" name="p1" value="C"> Melhorar no trabalho atual</label>
+
+            {% elif i == 2 %}
+            <p>2. Como é seu nível de familiaridade com computador?</p>
+            <label><input type="radio" name="p2" value="A" required> Básico</label>
+            <label><input type="radio" name="p2" value="B"> Intermediário</label>
+            <label><input type="radio" name="p2" value="C"> Avançado</label>
+
+            {% elif i == 3 %}
+            <p>3. Quando você encontra um conteúdo difícil, o que costuma fazer?</p>
+            <label><input type="radio" name="p3" value="A" required> Desisto e tento outra coisa</label>
+            <label><input type="radio" name="p3" value="B"> Procuro ajuda e continuo</label>
+            <label><input type="radio" name="p3" value="C"> Tento várias vezes até entender</label>
+
+            {% elif i == 4 %}
+            <p>4. Você gosta de resolver problemas ou desafios?</p>
+            <label><input type="radio" name="p4" value="A" required> Não gosto muito</label>
+            <label><input type="radio" name="p4" value="B"> Depende do problema</label>
+            <label><input type="radio" name="p4" value="C"> Sim, gosto bastante</label>
+
+            {% elif i == 5 %}
+            <p>5. Como você se sente trabalhando com regras, etapas e organização?</p>
+            <label><input type="radio" name="p5" value="A" required> Tenho dificuldade</label>
+            <label><input type="radio" name="p5" value="B"> Consigo com prática</label>
+            <label><input type="radio" name="p5" value="C"> Me sinto confortável</label>
+
+            {% elif i == 6 %}
+            <p>6. Quanto tempo por semana você consegue dedicar aos estudos?</p>
+            <label><input type="radio" name="p6" value="A" required> Menos de 3 horas</label>
+            <label><input type="radio" name="p6" value="B"> Entre 3 e 6 horas</label>
+            <label><input type="radio" name="p6" value="C"> Mais de 6 horas</label>
+
+            {% elif i == 7 %}
+            <p>7. Você conseguiria participar de aulas presenciais em um dos turnos (manhã, tarde ou noite)?</p>
+            <label><input type="radio" name="p7" value="A" required> Sim</label>
+            <label><input type="radio" name="p7" value="B"> Com dificuldade</label>
+            <label><input type="radio" name="p7" value="C"> Não</label>
+
+            {% elif i == 8 %}
+            <p>8. O que você espera ao concluir o curso?</p>
+            <label><input type="radio" name="p8" value="A" required> Entender melhor tecnologia</label>
+            <label><input type="radio" name="p8" value="B"> Criar projetos simples</label>
+            <label><input type="radio" name="p8" value="C"> Seguir para estudos mais avançados</label>
+
+            {% elif i == 9 %}
+            <p>9. Você costuma estudar sozinho(a) quando necessário?</p>
+            <label><input type="radio" name="p9" value="A" required> Raramente</label>
+            <label><input type="radio" name="p9" value="B"> Às vezes</label>
+            <label><input type="radio" name="p9" value="C"> Frequentemente</label>
+
+            {% elif i == 10 %}
+            <p>10. Se algo não funcionar de primeira, como você reage?</p>
+            <label><input type="radio" name="p10" value="A" required> Fico desmotivado(a)</label>
+            <label><input type="radio" name="p10" value="B"> Tento novamente com ajuda</label>
+            <label><input type="radio" name="p10" value="C"> Tento até conseguir</label>
+
+            {% elif i == 11 %}
+            <p>11. Você se interessa mais por atividades práticas, como montar, testar ou consertar equipamentos?</p>
+            <label><input type="radio" name="p11" value="A" required> Sim, gosto bastante</label>
+            <label><input type="radio" name="p11" value="B"> Depende da situação</label>
+            <label><input type="radio" name="p11" value="C"> Prefiro atividades mais teóricas</label>
+
+            {% elif i == 12 %}
+            <p>12. Você já teve curiosidade em desmontar ou entender como funciona um computador?</p>
+            <label><input type="radio" name="p12" value="A" required> Sim</label>
+            <label><input type="radio" name="p12" value="B"> Um pouco</label>
+            <label><input type="radio" name="p12" value="C"> Nunca tive contato</label>
+
+            {% elif i == 13 %}
+            <p>13. Você gosta de trabalhar com informações organizadas, como listas, tabelas ou planilhas?</p>
+            <label><input type="radio" name="p13" value="A" required> Gosto bastante</label>
+            <label><input type="radio" name="p13" value="B"> Mais ou menos</label>
+            <label><input type="radio" name="p13" value="C"> Não gosto muito</label>
+
+            {% elif i == 14 %}
+            <p>14. Você se interessa em entender como os dados são armazenados e utilizados nos sistemas?</p>
+            <label><input type="radio" name="p14" value="A" required> Muito</label>
+            <label><input type="radio" name="p14" value="B"> Um pouco</label>
+            <label><input type="radio" name="p14" value="C"> Pouco ou nenhum</label>
+            {% endif %}
+        </div>
+        {% endfor %}
+
+        <button type="submit">Enviar</button>
+    </form>
+</div>
+</body>
+</html>

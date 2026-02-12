@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultado da Orientação</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>Resultado da Orientação</h1>
+    <h2>Curso recomendado:</h2>
+    <p style="text-align:center; font-size: 22px; color: #007BFF;"><strong>{{ recomendado }}</strong></p>
+
+    <h2>Pontuação por curso:</h2>
+    <ul>
+        <li>Informática Básica: {{ pontuacao.informatica }}</li>
+        <li>Programação Web: {{ pontuacao.web }}</li>
+        <li>Manutenção de Micros: {{ pontuacao.manutencao }}</li>
+        <li>Banco de Dados: {{ pontuacao.dados }}</li>
+    </ul>
+
+    <p style="text-align:center;">Obrigado por participar! 💻🚀</p>
+    <a href="/" style="display:block; text-align:center; margin-top:20px;">Voltar ao formulário</a>
+</div>
+</body>
+</html>
